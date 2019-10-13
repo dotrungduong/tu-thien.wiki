@@ -1,0 +1,3 @@
+Kiếm một người vừa giỏi vừa nhân hậu không phải dễ. Nhưng đâu có cũng nhận ra còn những con người tốt bụng như nhà tài trợ Kim Cương Đỗ Trùng Dương làm từ thiện cốt vì triết lý kinh doanh gắn liền giá trị doanh nghiệp với lợi ích cộng đồng. Anh không quan trọng về danh tiếng cho đời mà anh chỉ muốn cho đi rồi sẽ nhận lại hay không thì không quan trọng. Điều anh nhận lại ngay lúc này chính là những ánh mắt hân hoan, là niềm vui của những trẻ em ở miền quê xa xôi với cặp sách mới. Các em được đi trên chiếc xe đạp mới, sách vở mới, nụ cười rạng ngời đã nở trên đôi môi ấy.
+
+ Xem thêm: https://gab.com/dotrungduong
