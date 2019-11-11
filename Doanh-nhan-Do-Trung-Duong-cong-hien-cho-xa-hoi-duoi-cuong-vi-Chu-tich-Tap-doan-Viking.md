@@ -1,6 +1,9 @@
 Là chủ tịch tập đoàn Viking, cũng là một trong những CEO có tiếng tăm trong ngành bất động sản, doanh nhân **Đỗ Trùng Dương** không chỉ cho thấy được tư duy chiến lược kinh doanh của mình khi gặt hái được rất nhiều thành công trong những dự án mà ông đầu tư, mà còn cho rằng sức mạnh của doanh nghiệp còn phải gắn liền với những giá trị cộng đồng. Ngoài những dự án bất động sản được ông đầu tư, thì những chiến dịch đem lại lợi ích cho cộng đồng xã hội cũng luôn được ông quan tâm đến. Tiêu biểu có thể kể đến ông **Đỗ Trùng Dương cống hiến cho xã hội** ngân sách 500 triệu để xây dựng thư viện chuẩn quốc gia và là nhà tài trợ Vàng cho chương trình Caravan thiện nguyện.
 
+Tìm hiểu tại: http://dotrungduong.com/
+
 <img src="https://i.imgur.com/Fpr1HkM.jpg" alt="" class="js-lazy-loaded qa-js-lazy-loaded">
+
 
 **Chương trình Caravan thiện nguyện**
 
